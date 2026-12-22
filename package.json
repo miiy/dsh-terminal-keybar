@@ -1,6 +1,6 @@
 {
   "name": "dsh-terminal-keybar",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "On touch devices, supplies the keys a phone's soft keyboard lacks (Escape, Tab, Enter, Ctrl-C and the arrow keys) as a translucent on-screen column beside the active terminal.",
   "type": "module",
   "license": "MIT",
@@ -26,7 +26,8 @@
     "xterm"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
   },
   "exports": {
     ".": "./index.js",

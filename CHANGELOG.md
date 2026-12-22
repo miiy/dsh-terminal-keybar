@@ -2,6 +2,12 @@
 
 Versions follow [SemVer](https://semver.org/).
 
+## 1.0.4
+
+### Changed
+- Declare compatibility with DeepSeek Harness `0.3.0-rc.4` (`engines.dsh: ^0.3.0-rc.4`).
+- Revalidate the `shell.overlay`, `sidebarRight`, `locale`, `slots` and `webTerminals` surfaces against 0.3.0-rc.4; no client code change was needed.
+
 ## 1.0.3
 
 ### Added
